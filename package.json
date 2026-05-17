@@ -1,0 +1,18 @@
+{
+  "name": "task-manager-1",
+  "version": "1.0.0",
+  "description": "A lightweight and beginner-friendly **Task Manager REST API** built with **Node.js and Express**.   This project demonstrates core backend concepts like **routing, MVC structure, CRUD operations, filtering, and searching**, using an **in-memory data store** (no database).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  },
+  "type": "commonjs"
+}
